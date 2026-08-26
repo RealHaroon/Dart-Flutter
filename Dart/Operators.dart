@@ -29,11 +29,26 @@ void main() {
   // Relational Operators
   int num = 2;
 
-  if (num > 0) {
-    print("Its a positive number");
-  } else {
-    print("Its Negative Number");
-  }
+  print(2>=1);
+  print(2<=1);
+  print(2>1);
+  print(2<1);
+  print(2!=1);
+
+
+  //  Relational Operators
+  print(true || false);
+  print(true && false);
+  print(true || true);
+  print(true && true);
+  print(false || false);
+  print(false && false);
+  print(!false);
+  print(7==7 && 6==6 && 4==3 && 1==1);
+  print(7==7 ||6==6 || 4==3 || 1==1);
+
+
+
 
   // Terinary Operators
   String isEven = num % 2 == 0 ? "Even" : "Odd";

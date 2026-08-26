@@ -16,19 +16,23 @@ void main(){
   // print(num%10);
   // print(num~/10);
   int sum=0;
+  
   int rev=0;
   sum=sum+num%10;
   rev=rev*10+num%10;
+
   num=num~/10;
   print("Sum of digits is : $sum");
   print("Reverse of number is : $rev");
   print("Num: $num");
+
   rev=rev*10+num%10;
   sum=sum+num%10;
   num=num~/10;
   print("Sum of digits is : $sum");
   print("Reverse of number is : $rev");
   print("Num: $num");
+
   rev=rev*10+num%10;
   sum=sum+num%10;
   num=num~/10;
@@ -46,6 +50,8 @@ void main(){
   // sum=sum+num%10;
   // num=num~/10;
   // print("SUm : $sum");
+
+  
   
 
 
