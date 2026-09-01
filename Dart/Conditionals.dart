@@ -55,6 +55,34 @@ void main() {
   // }else{
   //   print('Father Must Have Domicle');
   // }
+
+  print('Enter Experience');
+  int expi=int.parse(stdin.readLineSync()!);
+  if(expi>=5){
+    print('Enter Tech Stack');
+    String stack=stdin.readLineSync()!.toLowerCase();
+    if(stack=='javascript'){
+      print('Enter City');
+      String city=stdin.readLineSync()!.toLowerCase();
+      if(city=='badin'){
+        print('Enter Your Field');
+        String dept=stdin.readLineSync()!.toLowerCase();
+        if(dept=='cs'||dept=='it'||dept=='softeng'){
+          print('You are Eligible');
+        }else{
+          print('CS IT Soft-Eng Fields only');
+        }
+      }else{
+        print('City must be badin');
+      }
+    }else{
+      print('Tech Stack must be javascript');
+    }
+  }else{
+    print('Experience must be 5 years or greater');
+  }
+
+  
   
 
 
