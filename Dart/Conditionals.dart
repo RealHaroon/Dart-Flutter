@@ -67,7 +67,7 @@ void main() {
       if(city=='badin'){
         print('Enter Your Field');
         String dept=stdin.readLineSync()!.toLowerCase();
-        if(dept=='cs'||dept=='it'||dept=='softeng'){
+        if(['softeng','cs','it'].contains(dept)){
           print('You are Eligible');
         }else{
           print('CS IT Soft-Eng Fields only');
@@ -80,9 +80,25 @@ void main() {
     }
   }else{
     print('Experience must be 5 years or greater');
-  }
+   }
 
-  
+  //--------------------------------------------------------
+
+  // print("Enter Light Color");
+  // String color=stdin.readLineSync()!.toLowerCase();
+  // if(color=='red'){
+  //   print('Stop!');
+  // }else if (color=='yellow'){
+  //   print('Wait');
+  // }else if(color=='green'){
+  //   print('GO!');
+  // }else{
+  //   print('Invalid COlor');
+  // }
+
+
+
+
   
 
 
