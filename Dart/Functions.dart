@@ -32,11 +32,32 @@ void finalFunc(){
   take();
 }
 
+void sum(int a , int b){
+  print("Sum of $a and $b is ${a+b}");
+}
 
-void main() {
+void data({ required String  name, required int age,required String email}){
+  print("Name : $name");
+  print("Age : $age");
+  print("Email : $email");
+}
+
+void  checkMarks(String name1, String name2, int marks1, int marks2){
+  if(marks1>marks2){
+    print("$name1 has highest marks" );
+  }else if(marks1<marks2){
+    print("$name2 has highest marks");
+  }else{
+    print("Both have same marks");
+  }
+}
+void main() { 
 
   // greeting();
   // print(sayHello("haroon"));
 
-  finalFunc();
+  // finalFunc();
+  // sum(10, 2);
+  // data(name: "haroon", age: 21,email:  "haroon@gmail.com");
+  checkMarks("haroon", "talha", 43, 55);
 }
