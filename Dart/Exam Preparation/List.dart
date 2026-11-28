@@ -24,6 +24,10 @@ void main() {
   print(lst.contains('2'));
   print(lst.indexOf('2'));
   
+  // Condition Filtering
+  List<int> marks=[50,42,56,53,60];
+  List <int> passed=marks.where((mark)=> mark >=50).toList();
+  print(passed);
 
   
 }

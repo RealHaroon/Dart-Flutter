@@ -1,6 +1,5 @@
 import 'dart:io';
 
-import 'Functions.dart';
 
 class Jake{
   String ? email;
