@@ -109,7 +109,20 @@ void main() {
 
   sum(10, 2);
 
+  //----------------------
+  user(u1Name: 'haroon', u1Email: 'haroon@gmail.com', u1Marks: 22, u2Name: 'ali', u2Email: 'ali@gmail.com', u2Marks: 43);
+
+  Student std=new Student();
+  print('${std.name} ${std.age}');
+  Work work =new Work();
+  print('${work.name} ${work.age}');
+  work.name='haroon';
+  work.age=17;
+  print('${work.name} ${work.age}');
+
+
 }
+
 void jake(){
   print("Jack is calling ");
 }
@@ -133,4 +146,41 @@ void fake(){
 // Program 8 
 void sum(int a,int b){
 print("sum of $a and $b is : ${a+b}");
+}
+
+// Program 9 
+void user({
+  required String u1Name,
+  required String u1Email,
+  required int u1Marks,
+  required String u2Name,
+  required String u2Email,
+  required int u2Marks,
+}){
+if(u1Marks>u2Marks){
+  print('User $u1Name');
+}else if(u1Marks < u2Marks){
+  print('User $u2Marks');
+}else{
+  print("User has Equal Marks");
+}
+}
+
+// Program 10
+class Student{
+  String name='haroon';
+  int age=30;
+  void show(){
+    print("Your name is $name");
+    print('Your Age is $age');
+  }
+}
+
+class Work{
+  String? name;
+  int? age;
+  void show(){
+    print("Your name is $name");
+    print("Your Age is $age");
+  }
 }
